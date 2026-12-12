@@ -1,0 +1,6 @@
+data/
+work/
+.nextflow*
+*.h5ad
+.DS_Store
+__pycache__/

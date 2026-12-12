@@ -1,0 +1,21 @@
+name: tme_scrna
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - scanpy>=1.10
+  - anndata>=0.10
+  - leidenalg
+  - igraph
+  - harmonypy
+  - scrublet
+  - celltypist
+  - palantir
+  - liana>=1.7
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - pip
